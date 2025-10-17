@@ -1,3 +1,22 @@
+
+**October 7th**
+
+zliang12,wyma2, Hua-yy attended this meeting.
+
+UI & Storyboards. UI Mockups: Every screen/page in the app must have its own mockup. Mockups must be detailed enough to represent the actual app layout. Storyboard: Storyboard = UI mockups + arrows. Arrows must clearly show user actions, navigation flow, and system responses. Each storyboard page corresponds to a single UI screen. Must reflect exactly how the app works step by step. Design Expectations: Add color, layout, and style so the mockups are attractive. Presentation-quality visuals are expected. Avoid last-minute UI changes → changing the UI requires storyboard changes too.
+
+2. UML & CRC Cards. UML Diagrams: Required as part of Part 1 deliverable. Must clearly illustrate system architecture and relationships. CRC Cards: Each card must specify: Responsibilities → what the class does. Collaborators → which other classes it interacts with. CRC helps identify class design and communication patterns.
+
+3. Meetings & TA Responsibility. Meetings: Must be recorded every time. Attendance is mandatory for all team members. Meeting outcomes and files must be uploaded to GitHub after each session. TA’s Role: Responsible for clarifying what tasks need to be done. Identifies what holds members back (blockers). Ensures team members are accountable for their assigned work.
+
+4. GitHub Workflow & Version Control. Issues & Tracking: GitHub Issues should be used to log tasks, bugs, and progress. Uploads: UI mockups, storyboard, UML, and CRC cards should all be stored on GitHub. Commit Rules: Each team member commits only their own work. No committing on behalf of others. Each person must add their own comment in commits → ensures accountability. Commit messages must be clear, descriptive, and meaningful. Garbage or vague commit messages are not acceptable.
+
+5. Accountability & Transparency. Meeting recordings ensure accountability → members can be traced to contributions. Equal participation must be demonstrated by: Each person making their own commits. Each person documenting their contributions. TA and team can review recordings and GitHub logs to verify contributions.
+
+6. Workflow & Deliverables. Workflow: Maintain real-time communication across the team. Ensure consistent and regular GitHub updates. Stick to agreed workflow for documentation and development. Deliverables for Part 1: CRC Cards. UML Diagrams. Storyboard with complete UI mockups. Team Expectations: Equal distribution of work among all members. Everyone must know what they have done and be able to explain it. Contributions should be balanced to demonstrate fair workload.
+
+#
+
 **October 10th**
 
 All group members met online to discuss the availability time for working on the project.
