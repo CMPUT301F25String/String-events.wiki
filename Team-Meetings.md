@@ -46,15 +46,21 @@ Most of the UI mockups are completed now
 All members went to lab section to discuss project progress with the TA
 
 Things to Focus On:
-Ranking story points based on risk level from scale of 1-7 in the projects tab (product backlog)
+Ranking story points based on risk level from a scale of 1-7 in the projects tab (product backlog)
 
 Assigning story points to implement to team members
 
-Creating new UI screens for login, registering, admin, creating events
+Creating new UI screens for login, registration, admin, and creating events
 
 Finishing storyboard
 
 Finishing CRC cards and uploading them to GitHub using markdown
 
 #
+
+**October 17th**
+
+All members met online to discuss the product backlog, user stories, and risk levels/story points.
+
+
 
