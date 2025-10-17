@@ -60,7 +60,9 @@ Finishing CRC cards and uploading them to GitHub using markdown
 
 **October 17th**
 
-All members met online to discuss the product backlog, user stories, and risk levels/story points.
+All members met online to discuss the product backlog, user stories, and risk levels/story points
+We decided that each member should do around 20 story points (hours) worth of user stories for the development of the app, and work together equally to replicate the design of the app in XML
 
-
+Additional UI mockup screens that are missing will be added to the Figma during the weekend
+CRC cards will be finalized during the weekend of Oct 17th and posted to GitHub in Markdown format
 
