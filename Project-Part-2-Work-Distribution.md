@@ -11,3 +11,8 @@ Worked on the **User Interface Mockup** and added corresponding **User Stories**
 Worked on the CRC crads.
 
 **Estimated Time Spent:** 2 hours
+
+### Xiankai Guo (STG402)
+**Contributions:**
+Worked on the User Interface Mockup and created user stories on GitHub. 
+**Estimated Time Spent：3-4 hours
