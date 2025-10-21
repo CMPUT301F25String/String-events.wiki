@@ -22,7 +22,7 @@ Estimated Time Spent: 3-4 hours
 
 ### Weiyang Ma
 Contributions:
-Admin, Organizer UI implementation. User UI rework. Storyboard preliminary drafting. UI Descriptions, and User Story Matching. Storyboard User Story matching rework.
+Admin, Organizer UI implementation. User UI rework. Storyboard preliminary drafting. UI Descriptions, and User Story Matching. Storyboard User Story matching rework. UI planning rework. 
 
 Estimated Time Spent
 10+ hours
