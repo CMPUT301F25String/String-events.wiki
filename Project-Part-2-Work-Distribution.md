@@ -33,3 +33,10 @@ Storyboard drafting. Creating Storyboard. CRC Card Rework. User Story Planning. 
 
 Estimated Time Spent
 15+ hours
+
+### Joshua Hua
+Contributions:
+CRC Card rework. Meeting Minutes. 
+
+Estimated Time Spent
+2 hours
