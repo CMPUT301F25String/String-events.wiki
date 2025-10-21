@@ -5,9 +5,9 @@ Worked on the **User Interface Mockup** and added corresponding **User Stories**
 
 **Estimated Time Spent:** 4–5 hours
 
-###Ao Lu (alu9)
+### Ao Lu (alu9)
 
-Contributions:
+**Contributions:**
 Worked on the CRC crads.
 
-Estimated Time Spent: 2 hours
+**Estimated Time Spent:** 2 hours
