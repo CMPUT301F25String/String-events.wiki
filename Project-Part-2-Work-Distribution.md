@@ -9,7 +9,7 @@ Estimated Time Spent:
 ### Ao Lu (alu9)
 
 Contributions:
-Worked on the CRC crads.
+Developed CRC Card
 
 Estimated Time Spent: 
 2 hours
