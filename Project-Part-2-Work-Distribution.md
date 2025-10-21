@@ -4,3 +4,10 @@ Enter the amount of work which you have completed:
 Worked on the **User Interface Mockup** and added corresponding **User Stories** to the storyboard (Entrant, Organizer, and Admin). Helped ensure the requirements were correctly linked to each screen in Figma.  
 
 **Estimated Time Spent:** 4–5 hours
+
+###Ao Lu (alu9)
+
+Contributions:
+Worked on the CRC crads.
+
+Estimated Time Spent: 2 hours
