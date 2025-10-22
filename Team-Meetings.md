@@ -70,8 +70,11 @@ CRC cards will be finalized during the weekend of Oct 17th and posted to GitHub 
 
 **October 21**
 
-All members except Hua-yy attended the in-person lab section meeting
-User stories on the project board need to have labels and estimates
-Rework storyboard so that users can be entrants and organizers at the same time without having to log out
+All members except Hua-yy attended the in-person lab section meeting  
+
+User stories on the project board need to have labels and estimates  
+
+Rework storyboard so that users can be entrants and organizers at the same time without having to log out  
+
 Current focus should be on getting started on project part 3 early
 
