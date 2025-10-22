@@ -66,6 +66,8 @@ We decided that each member should do around 20 story points (hours) worth of us
 Additional UI mockup screens that are missing will be added to the Figma during the weekend
 CRC cards will be finalized during the weekend of Oct 17th and posted to GitHub in Markdown format
 
+#
+
 **October 21**
 
 All members except Hua-yy attended the in-person lab section meeting
