@@ -78,3 +78,16 @@ Rework storyboard so that users can be entrants and organizers at the same time 
 
 Current focus should be on getting started on project part 3 early
 
+#
+
+**October 24**
+
+All members attended an online meeting  
+Discussed what each person should do first on the project  
+zliang12 is responsible for making XML for the profile screen  
+wyma2 is responsible for making the login, register, and notification screens
+Alex-god281 is responsible for making the event details screen  
+STG402 is responsible for making the events screen (browsing events)  
+AO-L-1001 is responsible for the lottery information and edit information screens  
+These screens mostly make up the app and are used extensively in the core features, so they should be done first
+
