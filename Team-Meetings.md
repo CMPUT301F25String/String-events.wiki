@@ -91,3 +91,17 @@ STG402 is responsible for making the events screen (browsing events)
 AO-L-1001 is responsible for the lottery information and edit information screens  
 These screens mostly make up the app and are used extensively in the core features, so they should be done first
 
+#
+
+**October 28**
+
+All members except Alex-god281 attended the in-person lab meeting  
+Discussed progress with project part 3 with TA  
+The next steps within the next few days are to finish up the XML for the major screens (even if they're not perfect) and start implementing the backend Java logic for those major screens
+
+
+
+
+
+
+
