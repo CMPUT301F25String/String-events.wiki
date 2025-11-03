@@ -99,8 +99,45 @@ All members except Alex-god281 attended the in-person lab meeting
 Discussed progress with project part 3 with TA  
 The next steps within the next few days are to finish up the XML for the major screens (even if they're not perfect) and start implementing the backend Java logic for those major screens
 
+#
 
+**October 31**
 
+All members met online to discuss their progress with tasks to have mostly done by the upcoming Tuesday November 4th lab session  
+Earlier in the week, everyone was assigned tasks on the project to do  
+Everyone practiced Scrum methods during the meeting  
+
+wyma2:  
+implement database connection with user login and register screens and admin login  
+implement database layout with sections for profile info, joined events, created events, event notifications, etc...  
+link screens together using java  
+add xml for admin dashboard screen  
+when event is created or when event is clicked, it leads to the event overview screen  
+
+STG402:  
+setup listview in events screen to display events  
+when event is clicked, it leads to a new fragment which contains the event details for that event (similar to weiyang's task)  
+add xml for lottery screen  
+implement lottery participants rolling (except the sending notifications part)  
+
+zliang12: 
+add button to switch to organizer view in profile screen  
+add xml for create event screen  
+fully implement creating events in create event screen  
+set up listview in notification screen to display notifications  
+when notification is clicked, it leads to a new fragment which contains the event details for that notification  
+
+Alex-god281:  
+add xml for organizer event details screen  
+when roll participants button is clicked, it leads to lottery screen  
+add xml for canceled, participating, and waitlist users screens (they are all very similar)  
+setup listview for canceled, participating, and waitlist users screens  
+
+AO-L-1001:  
+when edit button in profile screen is clicked, it leads to edit information screen (try to make this a fragment)  
+when lottery information in profile screen is clicked, it leads to lottery information screen (try to make this a fragment)  
+when log out button in profile screen is clicked, it goes back to the welcome screen  
+add xml for admin screens (admin event management, admin event details, admin profile management etc...)  
 
 
 
