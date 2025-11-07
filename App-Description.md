@@ -1,0 +1,5 @@
+This app is developed as part of the CMPUT 301 course project. Its goal is to create a fair and accessible way for members to register for events hosted at community centres. Instead of the first come, first serve, this app uses a lottery event sign up system.
+
+entrants can express interest in events by joining a waiting list during the registration period. Once registration closes, the system randomly selects participants based on the event’s capacity. Selected entrants are notified and can accept or decline their invitation. If someone declines, a new entrant is drawn automatically from the waiting list. 
+
+The app supports multiple user roles: User/organizers and admins. Entrants can browse or filter events, join waiting lists, manage their profiles, and receive notifications. Users can also act as organizer, allowing them to create and manage events, upload posters, set registration periods, draw participants, and send notifications. Administrators can manage the overall app by managing users, events, and uploaded content.
