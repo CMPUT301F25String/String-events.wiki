@@ -139,6 +139,11 @@ when lottery information in profile screen is clicked, it leads to lottery infor
 when log out button in profile screen is clicked, it goes back to the welcome screen  
 add xml for admin screens (admin event management, admin event details, admin profile management etc...)  
 
+**November 4th**
 
+All members met during the lab session to discuss their progress with tasks and get feedback on what has already been done  
+zliang12 and wyma2 will continue implementing user stories and getting the app demo prepared  
+STG402 and Alex-god281 will finish up their tasks from last week and add UI testing + method testing into the app  
+AO-L-1001 will finish up his task from last week and add Javadocs into the app  
 
 
