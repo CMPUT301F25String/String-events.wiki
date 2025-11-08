@@ -9,10 +9,11 @@ Estimated Time Spent:
 ### Ao Lu (alu9)
 
 Contributions:
-Developed CRC Card
+Developed CRC Card.
+Designed and implemented multiple Admin UI screens, including Event Management, Image Management, Profile interfaces... Developed ListView structures with adapters for data display. Connected Admin Dashboard buttons to their respective screens to ensure seamless navigation. Authored full Javadoc documentation for all Java classes to enhance code clarity and maintainability. Collaborated on debugging activity registration and improving layout integration across the admin module.
 
 Estimated Time Spent: 
-2 hours
+18 hours
 
 ### Xiankai Guo (STG402)
 Contributions:
