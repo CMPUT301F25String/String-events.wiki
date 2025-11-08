@@ -2,7 +2,7 @@ Indicate what you have worked on and how many hours spent:
 
 
 Jason Liang: 
-* Finished User Story: US 01.02.03,  US 02.01.04, US 02.03.01, US 02.04.01 , US 02.02.03, US 01.05.02, US 01.05.03, US 01.01.01, US 01.01.02 . Finished add button to switch to organizer view in profile screen, add xml for create event screen, fully implement creating events in create event screen, set up listview in notification screen to display notifications, when notification is clicked, it leads to a new fragment which contains the event details for that notification, created admin profile management screen. Extensive debugging, team management, and git merging. Integrated Created Event Screen, Create Event Screen, Event Details Screen (Invite Response). 
+* Finished User Story: US 01.02.03,  US 02.01.04, US 02.03.01, US 02.04.01 , US 02.02.03, US 01.05.02, US 01.05.03, US 01.01.01, US 01.01.02 . Finished add button to switch to organizer view in profile screen, add xml for create event screen, fully implement creating events in create event screen, set up listview in notification screen to display notifications, when notification is clicked, it leads to a new activity which contains the event details for that notification, created admin profile management screen. Extensive debugging, team management, and git merging. Integrated Created Event Screen, Create Event Screen, Event Details Screen (Invite Response). 
 * Hours Spent: 40+
 
 Weiyang Ma: 
