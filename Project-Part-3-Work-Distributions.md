@@ -10,6 +10,7 @@ Weiyang Ma:
 * Hours Spent: 40+
 
 Xiankai Guo：
+
 *Finished User Story:
 US 01.01.03, US 01.06.02, US 01.05.05, US 02.05.02, US 02.05.03.
 Finished setup of listview in event screen to display events, and when an event is clicked, it leads to a new fragment which contains the event details for that event. Added xml for lottery screen and implemented participant rolling (except the sending notifications part). Contributed multiple method tests to enhance functionality verification and coverage, and assisted with Android UI tests such as EventScreenTest and related debugging. Ensured proper integration between event display, event details navigation, and lottery logic for consistent user experience.
