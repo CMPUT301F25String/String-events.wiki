@@ -2,7 +2,7 @@ Indicate what you have worked on and how many hours spent:
 
 
 Jason Liang: 
-* Finished User Story: US 01.02.03,  US 02.01.04, US 02.03.01, US 02.04.01 , US 02.02.03, US 01.05.02, US 01.05.03, US 01.01.01, US 01.01.02 . Finished add button to switch to organizer view in profile screen, add xml for create event screen, fully implement creating events in create event screen, set up listview in notification screen to display notifications, when notification is clicked, it leads to a new activity which contains the event details for that notification, created admin profile management screen. Extensive debugging, team management, and git merging. Integrated Created Event Screen, Create Event Screen, Event Details Screen (Invite Response). 
+* Finished User Story: US 01.02.03,  US 02.01.04, US 01.06.02, US 02.03.01, US 02.04.01 , US 02.02.03, US 01.05.02, US 01.05.03, US 01.01.01, US 01.01.02 . Finished add button to switch to organizer view in profile screen, add xml for create event screen, fully implement creating events in create event screen, set up listview in notification screen to display notifications, when notification is clicked, it leads to a new activity which contains the event details for that notification, created admin profile management screen. Extensive debugging, team management, and git merging. Integrated Created Event Screen, Create Event Screen, Event Details Screen (Invite Response). 
 * Hours Spent: 40+
 
 Weiyang Ma: 
@@ -11,9 +11,9 @@ Weiyang Ma:
 
 Xiankai Guo：
 
-* Finished User Story:
-US 01.01.03, US 01.06.02, US 01.05.05, US 02.05.02, US 02.05.03.
-Finished setup of listview in event screen to display events, and when an event is clicked, it leads to a new fragment which contains the event details for that event. Added xml for lottery screen and implemented participant rolling (except the sending notifications part). Contributed multiple method tests to enhance functionality verification and coverage, and assisted with Android UI tests such as EventScreenTest and related debugging. Ensured proper integration between event display, event details navigation, and lottery logic for consistent user experience.
-* Hours Spent: 30
+* Worked on User Story:
+US 02.05.02, US 02.05.03.
+Added xml for lottery screen and implemented participant rolling (except the sending notifications part). Implemented method tests to enhance functionality verification and coverage, and assisted with Android UI tests such as EventScreenTest and related debugging. 
+* Hours Spent: 15
 
 
