@@ -1,8 +1,8 @@
 Click on the three images/storyboards for a full-resolution view of each
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/12cbaa3b-3477-4604-ac93-3dac20571707">
-    <img src="https://github.com/user-attachments/assets/12cbaa3b-3477-4604-ac93-3dac20571707"
+  <a href="https://github.com/user-attachments/assets/6b7d6336-f7ac-4689-85fb-f54a6957da3e">
+    <img src="https://github.com/user-attachments/assets/6b7d6336-f7ac-4689-85fb-f54a6957da3e"
          style="width:100%; height:auto;"
          alt="Entrant Storyboard">
   </a>
@@ -19,6 +19,7 @@ Click on the three images/storyboards for a full-resolution view of each
          alt="Admin Storyboard">
   </a>
 </p>
+
 
 
 
