@@ -38,3 +38,14 @@ please make it so when a button in the app is pressed, it exports a .csv file to
 you can test your code by creating an arraylist, inserting some testing data into it, and seeing if the exported file shows up in the phone downloads folder
 
 Completed by Wednesday nov 26th 11:59pm.
+
+New Assignment Nov 28th:
+* AO-L-1001: complete Javadocs for the entire project.
+
+* Alex-god281: Object Oriented Design update all UML diagrams and update all UI tests.
+
+* STG402: Method testing. Write complete and formal tests for all methods within the codebase. 
+
+* wyma2: pressure testing, debugging, update UI mockup and Storyboard.
+
+* zliang12: pressure testing, debugging, helping with UI tests, method tests, UML diagram, and javadocs.
