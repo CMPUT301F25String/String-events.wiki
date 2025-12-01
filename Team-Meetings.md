@@ -146,4 +146,11 @@ zliang12 and wyma2 will continue implementing user stories and getting the app d
 STG402 and Alex-god281 will finish up their tasks from last week and add UI testing + method testing into the app  
 AO-L-1001 will finish up his task from last week and add Javadocs into the app  
 
+**November 18th**
 
+All members except Alex-god281 met during the lab session to discuss their progress with tasks and get feedback on what has already been done. more feedback was given regarding imcompletion of javadocs and apporiate use of github. 
+
+
+**November 25th**
+
+All members except AO-L-1001 met during the lab session to discuss their progress with tasks and get feedback on what has already been done. Harshit enphsizes on the importance of sharing the work load. All user stories suppose to be completed by 27th.
