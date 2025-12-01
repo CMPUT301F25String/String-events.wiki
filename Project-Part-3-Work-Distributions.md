@@ -14,6 +14,6 @@ Xiankai Guo：
 * Worked on User Story:
 US 02.05.02, US 02.05.03.
 Added xml for lottery screen and implemented participant rolling (except the sending notifications part). Implemented method tests to enhance functionality verification and coverage, and assisted with Android UI tests such as EventScreenTest and related debugging. 
-* Hours Spent: 15
+* Hours Spent: 30
 
 
