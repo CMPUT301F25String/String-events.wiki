@@ -1,8 +1,8 @@
 Click on the image for full resolution view
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/08866422-a7f0-4998-b09a-616f0dc1d9e7">
-    <img src="https://github.com/user-attachments/assets/08866422-a7f0-4998-b09a-616f0dc1d9e7"
+  <a href="https://github.com/user-attachments/assets/42180ccd-2335-4704-ac53-03e8bf509c52">
+    <img src="https://github.com/user-attachments/assets/42180ccd-2335-4704-ac53-03e8bf509c52"
          style="width:100%; height:auto;"
          alt="301Project (1)">
   </a>
