@@ -154,3 +154,11 @@ All members except Alex-god281 met during the lab session to discuss their progr
 **November 25th**
 
 All members except AO-L-1001 met during the lab session to discuss their progress with tasks and get feedback on what has already been done. Harshit enphsizes on the importance of sharing the work load. All user stories suppose to be completed by 27th.
+
+**November 29th**
+
+zliang12 conducts sprint meeting on all members following the style of scrum. all work is on track so far. due dates are further clarified.  AO-L-1001 given hard deadline of 29th to complete javadocs.
+
+**November 30th**
+
+zliang12 conducted pair programming with wyma2 to debug and discuss progress. AO-L-1001's javadocs are not completed.
