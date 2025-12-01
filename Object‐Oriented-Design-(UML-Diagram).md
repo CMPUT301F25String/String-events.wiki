@@ -1,9 +1,9 @@
-Click on the image for full resolution view
+Click on the image for full-resolution view
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/f32ef5fd-bc54-488f-bea9-072a6aebaa9c">
-    <img src="https://github.com/user-attachments/assets/f32ef5fd-bc54-488f-bea9-072a6aebaa9c"
+  <a href="https://github.com/user-attachments/assets/a664bd2f-187e-483a-82cb-ac9f511b4748">
+    <img src="https://github.com/user-attachments/assets/a664bd2f-187e-483a-82cb-ac9f511b4748"
          style="width:100%; height:auto;"
-         alt="projectpart3UML">
+         alt="projectpart4UML">
   </a>
 </p>
