@@ -6,3 +6,5 @@ Weiyang Ma: update UI, update XML, finish admin user stories. finished revising 
 Jason liang: US 01.04.01, US 01.04.02, US 01.04.03, linking code for US 02.02.02, US 02.02.03, US 02.05.01, US 02.05.03, US 02.04.02, US 02.06.04. XML updates, major debugging. Helping other members with their code. UML diagram, CRC Cards, pressure testing, Team coordination. Hosting team meetings, planning each Scrum meeting, assigning task to all members.Est Hours spent: 45+
 
 Haonan Ma: US 01.01.04, US 02.02.02, add xml for some java class, help with UML diagram, all java ui tests. Hours spent: 40+
+
+Ao Lu: implement CSV export feature for organizers (export final entrant list from ArrayList to .csv file in phone Downloads). implement and test push notifications: button press sends notification to the phone, customize notification text to match in-app notifications, tapping notification opens the same screens as the in-app notifications. add comments for all classes and generate Javadocs. debugging, XML/UI updates, device/emulator testing. completed: US 02.06.05 and related push-notification user stories. Est Hours spent: 35+
