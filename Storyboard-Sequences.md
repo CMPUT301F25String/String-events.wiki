@@ -13,12 +13,13 @@ Click on the three images/storyboards for a full-resolution view of each
          alt="Organizer Storyboard">
   </a>
 
-  <a href="https://github.com/user-attachments/assets/c50aa61d-5929-4cae-93b9-f254e3377d10">
-    <img src="https://github.com/user-attachments/assets/c50aa61d-5929-4cae-93b9-f254e3377d10"
+  <a href="https://github.com/user-attachments/assets/812014a0-d1dc-4e37-bf7e-987e0bc7adac">
+    <img src="https://github.com/user-attachments/assets/812014a0-d1dc-4e37-bf7e-987e0bc7adac"
          style="width:100%; height:auto;"
          alt="Admin Storyboard">
   </a>
 </p>
+
 
 
 
