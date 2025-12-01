@@ -15,3 +15,26 @@ All other user stories done by due date.
 
 * STG402: setup listview in events screen to display events
 when event is clicked, it leads to a new fragment which contains the event details for that event add xml for lottery screen, Javadoc, UI testing, Method Testing
+
+
+
+
+* STG402:
+US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+please make it so a user can scan a QR code for a specific event (both within the app and outside the app) and it leads them to the event details page for that event
+the QR code will be generated when an organizer creates a new event but for now, you can test your code by having a random button generate the QR code
+the creating new event part you dont need to worry about 
+
+* Alex-god281:
+US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
+please make a new screen that shows a map and some points on the map which indicate where the users are
+i think it will be easiest to do this with each user having latitude and longitude coordinates 
+you can test your code by inserting some random coordinates and seeing if they show up on the map
+the design of this screen doesn't matter too much as long as it works
+
+* AO-L-1001:
+US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
+please make it so when a button in the app is pressed, it exports a .csv file to the phone downloads which contains the details of each entrant from an arraylist
+you can test your code by creating an arraylist, inserting some testing data into it, and seeing if the exported file shows up in the phone downloads folder
+
+Completed by Wednesday nov 26th 11:59pm.
